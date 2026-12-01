@@ -29,10 +29,10 @@ export function FinalCTA() {
         </Reveal>
 
         <Reveal delay={0.2}>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
             <Link
               to="/workshops#enquire"
-              className="font-mono-label inline-flex items-center gap-2.5 bg-[#0B0B0B] px-7 py-4 text-xs font-medium text-[#F4F1EC] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#F4F1EC] hover:text-[#0B0B0B]"
+              className="font-mono-label inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 bg-[#0B0B0B] px-7 py-4 text-xs font-medium text-[#F4F1EC] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#F4F1EC] hover:text-[#0B0B0B] sm:w-auto"
             >
               <span>Organise a Workshop</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -40,7 +40,7 @@ export function FinalCTA() {
 
             <Link
               to="/contact"
-              className="font-mono-label inline-flex items-center gap-2.5 border border-[#0B0B0B] px-7 py-4 text-xs font-medium text-[#0B0B0B] transition-colors duration-200 hover:bg-[#0B0B0B] hover:text-[#F4F1EC]"
+              className="font-mono-label inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 border border-[#0B0B0B] px-7 py-4 text-xs font-medium text-[#0B0B0B] transition-colors duration-200 hover:bg-[#0B0B0B] hover:text-[#F4F1EC] sm:w-auto"
             >
               <span>Get in Touch</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
