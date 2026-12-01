@@ -3,7 +3,6 @@ import { BrowserRouter, Route, Routes, useLocation, Link } from 'react-router-do
 import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
-import { PageLoader } from './components/PageLoader';
 import { Home } from './pages/Home';
 import { Workshops } from './pages/Workshops';
 import { Tutoring } from './pages/Tutoring';
@@ -59,7 +58,6 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollManager />
-        <PageLoader />
         <div className="vinura-grain" aria-hidden="true" />
         <div className="flex min-h-screen flex-col">
           <Navbar />

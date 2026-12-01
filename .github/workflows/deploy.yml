@@ -5,9 +5,8 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Required repository secrets in GitHub Settings -> Secrets and variables -> Actions:
-#   - NETLIFY_AUTH_TOKEN
-#   - NETLIFY_SITE_ID
+# Optional: Add NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID in GitHub
+# Settings -> Secrets and variables -> Actions to enable automated Netlify deploys.
 
 jobs:
   build-and-deploy:
@@ -35,14 +34,13 @@ jobs:
       - name: Build production bundle
         run: npm run build
 
-      - name: Deploy to Netlify
-        if: ${{ secrets.NETLIFY_AUTH_TOKEN != '' && secrets.NETLIFY_SITE_ID != '' }}
-        uses: nwtgck/actions-netlify@v3
-        with:
-          publish-dir: './dist'
-          production-branch: main
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          deploy-message: 'Deploy VINURA (${{ github.sha }})'
+      - name: Deploy to Netlify (when secrets are configured)
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then
+            echo "Skipping Netlify deploy: NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID secrets are not set."
+            exit 0
+          fi
+          npx --yes netlify-cli deploy --prod --dir=dist --message "Deploy VINURA (${{ github.sha }})"
