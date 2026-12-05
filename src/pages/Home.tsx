@@ -7,6 +7,7 @@ import { LearningProcess } from '../sections/LearningProcess';
 import { TutoringSection } from '../sections/TutoringSection';
 import { StudentOutcomes } from '../sections/StudentOutcomes';
 import { TeamSection } from '../sections/TeamSection';
+import { KeyDocumentsSection } from '../sections/KeyDocumentsSection';
 import { FinalCTA } from '../sections/FinalCTA';
 import { ContactSection } from '../sections/ContactSection';
 
@@ -28,6 +29,7 @@ export function Home() {
       <TutoringSection />
       <StudentOutcomes />
       <TeamSection />
+      <KeyDocumentsSection />
       <FinalCTA />
       <ContactSection />
     </>

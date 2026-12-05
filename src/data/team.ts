@@ -45,10 +45,10 @@ export const TEAM_MEMBERS: TeamMember[] = [
     bio: 'Co-leads institutional workshops, hands-on classroom mentoring, and guided technical execution so students leave every session with working, shareable builds.',
     linkedinUrl: 'https://www.linkedin.com/in/sunny-pendela/',
     image: {
-      src: '/assets/team/founders-linkedin-session.jpg',
-      alt: 'Pendela Sunny presenting during a VINURA polytechnic workshop session',
-      objectPosition: '43% 50%',
-      scaleClass: 'scale-[2.05] origin-[43%_51%]',
+      src: '/assets/workshops/vikarabad-sunny-mobile-demo.jpg',
+      alt: 'Pendela Sunny guiding students on mobile web development during the Vikarabad workshop session',
+      objectPosition: '78% 58%',
+      scaleClass: 'scale-[1.95] origin-[80%_64%]',
     },
   },
 ];

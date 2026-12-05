@@ -1,23 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Google-ready XML Sitemap for VINURA.
+  During production builds (e.g. Netlify or GitHub Actions with VITE_SITE_URL),
+  https://your-domain.com is automatically replaced with the live site URL.
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/</loc>
+    <loc>https://your-domain.com/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>/workshops</loc>
+    <loc>https://your-domain.com/workshops</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/tutoring</loc>
+    <loc>https://your-domain.com/tutoring</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/about</loc>
+    <loc>https://your-domain.com/about</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/contact</loc>
+    <loc>https://your-domain.com/contact</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.com/documents/Vikarabad_AI_Web_Development_Workshop_Report_04_Dec_2026.pdf</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.com/documents/Vinura_Web_Development_Workshop_Report_01_Dec_2026.docx</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.com/documents/AI_Assisted_Website_Workshop_Report_28_Nov_2026.docx</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://your-domain.com/documents/ZPHS_Sulthanpur_AI_Education_Workshop_Report_21_Nov_2026.docx</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

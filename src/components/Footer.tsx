@@ -63,6 +63,11 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/#documents" className="inline-block py-0.5 transition-colors hover:text-[#F4F1EC]">
+                    Workshop Reports
+                  </Link>
+                </li>
+                <li>
                   <Link to="/workshops#enquire" className="inline-block py-0.5 transition-colors hover:text-[#F4F1EC]">
                     Institutional Collaborations
                   </Link>

@@ -5,6 +5,7 @@ import { Reveal } from '../components/Reveal';
 import { SectionHeading } from '../components/SectionHeading';
 import { ContactForm } from '../components/ContactForm';
 import { WorkshopGallery } from '../sections/WorkshopGallery';
+import { KeyDocumentsSection } from '../sections/KeyDocumentsSection';
 import {
   FEATURED_WORKSHOP,
   INSTITUTIONAL_PROCESS,
@@ -194,6 +195,9 @@ export function Workshops() {
 
       {/* Interactive Workshop Gallery */}
       <WorkshopGallery showFooterCta={false} />
+
+      {/* Official Proceedings & Reports */}
+      <KeyDocumentsSection />
 
       {/* 5-Step Institutional Collaboration Process */}
       <section className="bg-[#0B0B0B] py-20 text-[#F4F1EC] sm:py-24">
